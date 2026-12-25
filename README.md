@@ -6,8 +6,7 @@
 
 A lightweight, offline-capable static WebKit & Kernel exploit portal for PlayStation 4 (Firmware 10.01 – 13.00).
 
----
-
+- **Live Host Address:** `https://emirhasan443.github.io/OceanBoxHenPS410-13/`
 
 ---
 
@@ -39,7 +38,7 @@ The host automatically identifies your PS4 firmware via the browser's `User-Agen
 ## 🚀 Quick Start Guide
 
 1. **Clear Browser Data:** On your PS4, open the Internet Browser, press **OPTIONS > Settings**, and clear both **Cookies** and **Website Data** to prevent cache conflicts.
-2. **Navigate to the Host:** Enter your **OceanBox Hen** GitHub Pages URL into the browser's address bar.
+2. **Navigate to the Host:** Enter `https://emirhasan443.github.io/OceanBoxHenPS410-13/` into the PS4 browser's address bar.
 3. **Offline Caching:** Wait until the progress reaches `100%` and displays `CACHED (first run) -- press X or tap to run`.
 4. **Launch Exploit:** Press **X** (or tap the screen) to initiate the chain and load **GoldHEN**.
 5. **Go Offline:** Once cached, bookmark the page and disconnect your PS4 from the internet for faster, offline launches.
