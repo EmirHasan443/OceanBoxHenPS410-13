@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" manifest="cache.appcache">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OceanBox Hen - PS4 Poops</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: radial-gradient(circle at 50% 0%, #0a2540 0%, #040c16 70%, #02060c 100%);
+    color: #d8e6f3;
+    font: 15px/1.45 "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  #brand {
+    text-align: center;
+    padding: 14px 12px 12px;
+    background: rgba(6, 18, 34, 0.9);
+    border-bottom: 1px solid #00e5ff;
+    box-shadow: 0 2px 14px rgba(0, 229, 255, 0.15);
+  }
+  #brand-top {
+    display: block;
+    margin-bottom: 4px;
+  }
+  #brand img {
+    width: 34px;
+    height: 34px;
+    margin-right: 10px;
+    border-radius: 50%;
+    border: 1px solid #00e5ff;
+    vertical-align: middle;
+  }
+  #brand b {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(0, 229, 255, 0.45);
+    vertical-align: middle;
+  }
+  #brand .sub {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: #38bdf8;
+  }
+  #wrap {
+    padding: 16px 20px;
+  }
+  #state {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    color: #e0f2fe;
+  }
+  #out {
+    white-space: pre-wrap;
+    font: 12px/1.5 Consolas, "Courier New", monospace;
+    background: rgba(6, 18, 34, 0.85);
+    color: #cbd5e1;
+    border: 1px solid rgba(0, 229, 255, 0.28);
+    border-radius: 8px;
+    padding: 12px 14px;
+    height: calc(100vh - 170px);
+    overflow-y: auto;
+  }
+  .ok { color: #34d399 !important; }
+  .bad { color: #f87171 !important; }
+  .warn { color: #fbbf24 !important; }
+</style>
+</head>
+<body>
+<div id="brand">
+  <span id="brand-top">
+    <img src="logo_raw.png" alt="OceanBox" width="34" height="34"><b>OceanBox Hen</b>
+  </span>
+  <span class="sub">by Amir Hasan, @amirhasan443 / OceanBox Repack</span>
+</div>
+
+<div id="wrap">
+  <div id="state">loading poops chain...</div>
+  <div id="out"></div>
+</div>
+<script type="module">import "./chain_poops.js";</script>
+</body>
+</html>
